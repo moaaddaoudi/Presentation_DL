@@ -1,0 +1,24 @@
+# --- IDE & OS Settings ---
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Python & Jupyter ---
+# Compiled python files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# --- Project Specific ---
+# Distribution folders (usually contain build artifacts)
+.dist/
+
+# Redundant archives (assuming you have the source files)
+archive.zip
